@@ -1,0 +1,55 @@
+{
+  "source": "AUDCHF",
+  "month": "202611",
+  "pct": 20,
+  "factor": 1.2,
+  "mode": "day-open deviation scale",
+  "rows": 30185,
+  "createdAt": "2026-12-18 11:48:24",
+  "env": [
+    {
+      "k": "Env_SymbolHisPath",
+      "v": "D:/GitHubRepos/SymbolHis/"
+    },
+    {
+      "k": "Env_SymbolHisRangePoints",
+      "v": ""
+    },
+    {
+      "k": "Env_GenSymbolHisRangePointsMin",
+      "v": ""
+    },
+    {
+      "k": "Env_GenSymbolHisRangePointsMax",
+      "v": ""
+    },
+    {
+      "k": "Env_GenSymbolHisStepAvg",
+      "v": ""
+    },
+    {
+      "k": "Env_GenSymbolHisSpreadMin",
+      "v": ""
+    },
+    {
+      "k": "Env_GenSymbolHisSpreadMax",
+      "v": ""
+    },
+    {
+      "k": "Env_GenSymbolHisRandomSeed",
+      "v": ""
+    },
+    {
+      "k": "Env_GenSymbolHisOverwrite",
+      "v": ""
+    },
+    {
+      "k": "Custom_SymbolHisPath",
+      "v": "D:/GitHubRepos/SymbolHis/"
+    },
+    {
+      "k": "Custom_ReportRoot",
+      "v": ""
+    }
+  ]
+}
